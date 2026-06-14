@@ -1,0 +1,14 @@
+[project]
+name = "interview-prep"
+version = "0.1.0"
+description = "Interview prep — Python practice, study notes, and supporting material"
+requires-python = ">=3.12"
+dependencies = []
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["problems", "tests"]
+python_files = ["test_*.py"]
+addopts = ["-ra", "--tb=short", "--import-mode=importlib"]

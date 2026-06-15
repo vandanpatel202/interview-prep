@@ -34,8 +34,12 @@ interview-prep/
 ├── conftest.py             # makes src/ importable from anywhere
 ├── src/interview_prep/
 │   └── datastructures/     # ListNode, TreeNode, etc. (added per category as needed)
-├── study-notes/            # Jupyter notebooks — one per pattern, conceptual
-│   └── 01-arrays-and-hashing.ipynb
+├── fundamentals/           # Jupyter notebooks — DSA refresher (read these first if rusty)
+│   ├── 01-complexity-and-big-o.ipynb
+│   └── 02-arrays-and-strings.ipynb
+├── study-notes/            # Jupyter notebooks — one per NeetCode pattern
+│   ├── 01-arrays-and-hashing.ipynb
+│   └── 02-two-pointers.ipynb
 └── problems/               # one folder per category, then one per problem
     └── arrays-and-hashing/
         └── 01-contains-duplicate/

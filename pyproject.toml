@@ -5,6 +5,13 @@ description = "Interview prep — Python practice, study notes, and supporting m
 requires-python = ">=3.12"
 dependencies = []
 
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/interview_prep"]
+
 [dependency-groups]
 dev = ["pytest>=8"]
 

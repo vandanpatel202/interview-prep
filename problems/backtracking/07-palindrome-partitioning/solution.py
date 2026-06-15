@@ -1,0 +1,15 @@
+"""
+131. Palindrome Partitioning
+https://leetcode.com/problems/palindrome-partitioning/
+"""
+from typing import List
+
+
+class Solution:
+    def partition(self, s: str) -> List[List[str]]:
+        """
+        Approach:
+        Time:  O(?)
+        Space: O(?)
+        """
+        raise NotImplementedError("implement partition")
